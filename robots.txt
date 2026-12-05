@@ -1,4 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://joonsense.github.io/sitemap.xml
